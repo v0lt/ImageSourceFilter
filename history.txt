@@ -1,5 +1,7 @@
 0.3.7 dev
 ----------------------
+Added support for .CR3 files (Canon).
+Added support for .PGM and .PPM files ("Netpbm Windows Imaging Component Codec" is required).
 
 0.3.6.199 - 2026-06-17
 ----------------------
