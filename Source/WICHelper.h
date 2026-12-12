@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2020-2025 v0lt
+ * Copyright (C) 2020-2026 v0lt
  *
  * SPDX-License-Identifier: LGPL-2.1-only
  */
@@ -37,6 +37,10 @@ DEFINE_GUID(GUID_ContainerFormatJpegXL, 0xFEC14E3F, 0x427A, 0x4736, 0xAA, 0xE6, 
 // https://github.com/team-charls/jpegls-wic-codec/blob/main/src/guids.ixx
 DEFINE_GUID(GUID_ContainerFormatJpegLS, 0x52c25458, 0x282d, 0x4ef4, 0xa6, 0x9f, 0x2, 0x1b, 0xb2, 0x98, 0x45, 0x43);
 
+// Netpbm Windows Imaging Component Codec
+// https://github.com/team-charls/netpbm-wic-codec/blob/main/src/guids.ixx
+DEFINE_GUID(GUID_ContainerFormatNetpbm, 0x70ab66f5, 0xcd48, 0x43a1, 0xaa, 0x29, 0x10, 0x13, 0x1b, 0x7f, 0x4f, 0xf1);
+
 enum ColorSystem_t {
 	CS_YUV,
 	CS_RGB, // RGB or CMYK
@@ -68,7 +72,10 @@ static const wchar_t* ContainerFormat2Str(const GUID guid)
 	else if (guid == GUID_ContainerFormatJXL
 		 ||  guid == GUID_ContainerFormatJpegXL) { pStr = L"JPEG XL"; }
 	else if (guid == GUID_ContainerFormatJpegLS) { pStr = L"JPEG-LS"; }
-	else { pStr = L"Unknown"; }
+	else if (guid == GUID_ContainerFormatNetpbm) { pStr = L"Netpbm"; }
+	else {
+		pStr = L"Unknown";
+	}
 
 	return pStr;
 }
