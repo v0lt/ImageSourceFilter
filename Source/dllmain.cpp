@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2020-2024 v0lt
+ * Copyright (C) 2020-2026 v0lt
  *
  * SPDX-License-Identifier: LGPL-2.1-only
  */
@@ -50,6 +50,7 @@ STDAPI DllRegisterServer()
 		L"0,12,,0000000C4A584C200D0A870A", // JPEG XL container
 		L"0,4,,44445320",                  // DDS
 		L"0,4,,49491A00",                  // CRW (Canon)
+		L"4,8,,6674797063727820",          // CR3 (Canon) (....ftypcrx )
 		L"0,4,,49492A00",                  // TIFF, DNG and other
 		L"0,4,,4949524F",                  // ORF (Olympus)
 		L"0,4,,49495500",                  // RW2 (Panasonic), RAW (Leica)
