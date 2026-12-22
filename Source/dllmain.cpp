@@ -60,7 +60,7 @@ STDAPI DllRegisterServer()
 		L"0,4,,004D524D",                  // MRW (Minolta)
 		L"0,3,,50350A",                    // PGM
 		L"0,3,,50360A",                    // PPM
-		//L"0,3,,50370A",                  // PAM
+		L"0,3,,50370A",                    // PAM
 	};
 
 	HKEY hKey;
